@@ -3,7 +3,7 @@
 A read-only [Obsidian](https://obsidian.md) plugin that turns the `.ipynb`
 notebooks in a vault into a library: open, search, link to and embed
 them, on desktop and mobile (iPad, iPhone). It works with any notebook
-tool; [Ganymede](https://github.com/tlockney/ganymede) is one of the apps
+tool; [Ganymede](https://github.com/ganymede-notebook/ganymede) is one of the apps
 it can hand a notebook to (see Open with). It started as a spike in
 [ganymede-ui#636](https://github.com/tlockney/ganymede-ui/issues/636) and
 moved here with its history; [docs/history.md](docs/history.md) is the
@@ -20,7 +20,7 @@ so you build it and copy three files into your vault. It needs Obsidian
 1. Build it:
 
    ```sh
-   git clone https://github.com/tlockney/obsidian-notebook-library.git
+   git clone https://github.com/ganymede-notebook/obsidian-notebook-library.git
    cd obsidian-notebook-library
    npm ci
    npm run build
@@ -183,7 +183,7 @@ vault>`. Ganymede must have the vault folder, once: grant it in
     (Obsidian 1.7.2+, when it reports a plain path or `file:` URL), else from
     the vault's name; it has to match the
     granted folder's name exactly. Not yet checked by hand on a device
-    ([#12](https://github.com/tlockney/obsidian-notebook-library/issues/12)).
+    ([#12](https://github.com/ganymede-notebook/obsidian-notebook-library/issues/12)).
     Not offered on Android, Windows or Linux.
 
 - **System default app**: Obsidian's `openWithDefaultApp`, on desktop
