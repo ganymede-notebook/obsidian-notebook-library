@@ -9,3 +9,10 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
+    ignore:
+      # typescript-eslint supports TypeScript below 6.1 only, and uses the
+      # JavaScript compiler API, which the TypeScript 7 package no longer
+      # exports (#28). 6.x still comes. Remove this when
+      # typescript-eslint supports TypeScript 7.
+      - dependency-name: "typescript"
+        versions: [">=7"]
